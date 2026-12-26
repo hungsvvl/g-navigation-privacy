@@ -69,7 +69,7 @@
             <li><strong>防止濫用：</strong>按帳戶統計的搜尋和路線請求次數（以雜湊計數，不使用帳戶 ID），以及位於伺服器前端的網路服務所見的 IP 位址。用於限制請求頻率，並暫時封鎖自動擷取資料的帳戶。</li>
             <li><strong>裝置認證：</strong>確認請求來自官方應用程式的檢查，並使用經過雜湊的裝置識別碼防止重複試用。我們只接收有效或無效的結果。</li>
             <li><strong>通知：</strong>平台推播通知服務的安裝 ID 和訊息權杖，用於傳送更新和服務通知。</li>
-            <li><strong>檢查更新：</strong>應用程式向 G Navigation 伺服器詢問應用程式和手錶應用程式的新版本；請求不附帶帳戶。</li>
+            <li><strong>檢查更新：</strong>應用程式向 G Navigation 伺服器詢問應用程式和手錶應用程式的新版本；請求不附帶帳戶。僅小米手錶應用程式的請求會附帶帳戶，用於檢查 Premium。</li>
             <li><strong>錯誤報告：</strong>技術日誌保存在手機上；只有您點按傳送並確認後才會傳送報告，應用程式不會自動傳送。</li>
             <li><strong>導航語音：</strong>語音包下載一次後，G Navigation 語音在手機上播報指引。如果您選擇系統的線上語音，指引語句可能傳送給該語音的供應商。</li>
           </ul>
@@ -123,7 +123,7 @@
                 <tr><th scope="row">防濫用計數</th><td data-label="保存至">2 到 7 天後自動失效</td></tr>
                 <tr><th scope="row">您回報的事件及照片</th><td data-label="保存至">事件到期，通常在數小時內</td></tr>
                 <tr><th scope="row">路標和攝影機回報</th><td data-label="保存至">60 天；已核准的路標會匿名保留</td></tr>
-                <tr><th scope="row">經過雜湊的裝置識別碼（不連結帳戶）</th><td data-label="保存至">最多三年，用於防止重複試用</td></tr>
+                <tr><th scope="row">裝置和登入帳戶的單向雜湊值</th><td data-label="保存至">最多三年，僅用於防止重複試用</td></tr>
                 <tr><th scope="row">購買紀錄</th><td data-label="保存至">授予和恢復 Premium 以及履行交易義務所需的期限</td></tr>
                 <tr><th scope="row">通知權杖</th><td data-label="保存至">被刪除為止；推播服務可能需要最多 180 天才能完全刪除</td></tr>
                 <tr><th scope="row">您傳送的錯誤報告</th><td data-label="保存至">最多 90 天</td></tr>

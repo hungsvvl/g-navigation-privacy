@@ -69,7 +69,7 @@
             <li><strong>防止滥用：</strong>按账户统计的搜索和路线请求次数（以哈希计数，不使用账户 ID），以及位于服务器前端的网络服务所见的 IP 地址。用于限制请求频率，并暂时封锁自动抓取数据的账户。</li>
             <li><strong>设备认证：</strong>确认请求来自官方应用的检查，并使用经过哈希的设备标识符防止重复试用。我们只接收有效或无效的结果。</li>
             <li><strong>通知：</strong>平台推送通知服务的安装 ID 和消息令牌，用于发送更新和服务通知。</li>
-            <li><strong>检查更新：</strong>应用向 G Navigation 服务器询问应用和手表应用的新版本；请求不附带账户。</li>
+            <li><strong>检查更新：</strong>应用向 G Navigation 服务器询问应用和手表应用的新版本；请求不附带账户。仅小米手表应用的请求会附带账户，用于检查 Premium。</li>
             <li><strong>错误报告：</strong>技术日志保存在手机上；只有您点按发送并确认后才会发送报告，应用不会自动发送。</li>
             <li><strong>导航语音：</strong>语音包下载一次后，G Navigation 语音在手机上播报指引。如果您选择系统的在线语音，指引语句可能发送给该语音的提供商。</li>
           </ul>
@@ -123,7 +123,7 @@
                 <tr><th scope="row">防滥用计数</th><td data-label="保存至">2 到 7 天后自动失效</td></tr>
                 <tr><th scope="row">您报告的事件及照片</th><td data-label="保存至">事件到期，通常在数小时内</td></tr>
                 <tr><th scope="row">路标和摄像头报告</th><td data-label="保存至">60 天；已核准的路标会匿名保留</td></tr>
-                <tr><th scope="row">经过哈希的设备标识符（不关联账户）</th><td data-label="保存至">最多三年，用于防止重复试用</td></tr>
+                <tr><th scope="row">设备和登录账户的单向哈希值</th><td data-label="保存至">最多三年，仅用于防止重复试用</td></tr>
                 <tr><th scope="row">购买记录</th><td data-label="保存至">授予和恢复 Premium 以及履行交易义务所需的期限</td></tr>
                 <tr><th scope="row">通知令牌</th><td data-label="保存至">被删除为止；推送服务可能需要最多 180 天才能完全删除</td></tr>
                 <tr><th scope="row">您发送的错误报告</th><td data-label="保存至">最多 90 天</td></tr>

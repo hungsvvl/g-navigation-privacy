@@ -69,7 +69,7 @@
             <li><strong>Abuse prevention:</strong> the number of search and route requests per account (counted with a hash, not the account ID), and the IP address at the network service in front of our servers. Used to limit request rates and temporarily block accounts that scrape data automatically.</li>
             <li><strong>Device attestation:</strong> a check that requests come from the official app, with a hashed device identifier to stop repeated trials. We receive only a valid / not valid result.</li>
             <li><strong>Notifications:</strong> an installation ID and messaging token of the platform's push notification service, to deliver update and service notices.</li>
-            <li><strong>Update checks:</strong> the app asks the G Navigation server about new versions of the app and the watch apps; the requests carry no account.</li>
+            <li><strong>Update checks:</strong> the app asks the G Navigation server about new versions of the app and the watch apps; the requests carry no account. For the Xiaomi watch app the request carries your account, to check Premium.</li>
             <li><strong>Error reports:</strong> technical logs stay on the phone; a report is sent only when you tap Send and confirm, and the app never sends one by itself.</li>
             <li><strong>Guidance voice:</strong> the G Navigation voice speaks directions on the phone, after its voice package is downloaded once. If you pick an online system voice, guidance sentences may be sent to that voice's provider.</li>
           </ul>
@@ -123,7 +123,7 @@
                 <tr><th scope="row">Abuse-prevention counters</th><td data-label="Kept until">They expire after 2 to 7 days</td></tr>
                 <tr><th scope="row">Incidents you report and their photos</th><td data-label="Kept until">The incident expires, within hours</td></tr>
                 <tr><th scope="row">Sign and camera reports</th><td data-label="Kept until">60 days; approved signs are kept anonymously</td></tr>
-                <tr><th scope="row">Hashed device identifier (not linked to the account)</th><td data-label="Kept until">Up to three years, to stop repeated trials</td></tr>
+                <tr><th scope="row">One-way hashes of the device and of the sign-in account</th><td data-label="Kept until">Up to three years, only to stop a repeated trial</td></tr>
                 <tr><th scope="row">Purchases</th><td data-label="Kept until">As long as needed to grant and restore Premium and meet transaction obligations</td></tr>
                 <tr><th scope="row">Notification token</th><td data-label="Kept until">It is deleted; the push service may take up to 180 days to remove it fully</td></tr>
                 <tr><th scope="row">Error reports you send</th><td data-label="Kept until">Up to 90 days</td></tr>
